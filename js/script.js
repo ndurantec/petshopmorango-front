@@ -31,7 +31,7 @@ function renderizaTabelaAlunos(alunos) {
 async function listaAlunos() {
   try {
     //const response = await axios.get('http://127.0.0.1:3000/alunos');
-    const response = await axios.get('https://escola-node.onrender.com/alunos');
+    const response = await axios.get('https://servidor-node-ljvv.onrender.com/alunos');
     console.log("Lista de alunos recebida:", response.data);
     
     // Passa a lista retornada pela API para carregar na tabela
